@@ -6,6 +6,13 @@ AURA Fashion is a modern and elegant fashion brand landing page designed using H
 
 To create a static webpage using semantic HTML and CSS while following modern web design principles and maintaining a structured layout.
 
+## 🌐 Live Demo
+
+[View Website](https://cherlasindhura29.github.io/AURA-Fashion-Landing-Page/
+)
+
+
+
 ## 🚀 Features
 
 * Semantic HTML5 Structure
