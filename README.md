@@ -8,7 +8,7 @@ To create a static webpage using semantic HTML and CSS while following modern we
 
 ## 🌐 Live Demo
 
-[View Website](https://cherlasindhura29.github.io/AURA-Fashion-Landing-Page/
+[View Website]( https://cherlasindhura29.github.io/decodelabs_task1/
 )
 
 
